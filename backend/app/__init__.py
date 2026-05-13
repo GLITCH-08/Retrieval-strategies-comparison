@@ -1,0 +1,2 @@
+"""Semantic RAG backend package."""
+

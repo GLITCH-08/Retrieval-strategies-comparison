@@ -1,0 +1,45 @@
+{
+  "documents": [
+    {
+      "source": "architecture-notes.md",
+      "topic": "scalability",
+      "text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth."
+    },
+    {
+      "source": "distributed-systems.md",
+      "topic": "distributed_systems",
+      "text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable."
+    },
+    {
+      "source": "load-balancing.md",
+      "topic": "load_balancing",
+      "text": "Load balancing spreads requests across healthy instances so no single worker becomes saturated. Modern load balancers combine health checks, connection draining, weighted routing, and autoscaling signals to absorb traffic spikes. They are essential during peak load because they preserve throughput while failing over around degraded instances."
+    },
+    {
+      "source": "caching.md",
+      "topic": "caching",
+      "text": "Caching reduces latency and backend load by storing frequently requested data near the caller. Effective cache design considers cache keys, invalidation, time to live, stampede protection, and hit ratio. Edge caches, Redis, and in-memory application caches each fit different latency and consistency requirements."
+    },
+    {
+      "source": "cloud-infrastructure.md",
+      "topic": "cloud_infrastructure",
+      "text": "Cloud infrastructure packages compute, storage, networking, identity, and managed services into repeatable deployment units. Teams use infrastructure as code, container orchestration, regional redundancy, secret management, and policy controls to create environments that can scale consistently across development, staging, and production."
+    },
+    {
+      "source": "ai-inference.md",
+      "topic": "ai_inference_systems",
+      "text": "AI inference systems must balance model quality, cost, and latency. Serving large models often requires batching, GPU scheduling, quantization, request prioritization, streaming responses, and fallback models. Retrieval augmented generation adds another dependency path, so vector search latency and prompt assembly must be optimized together."
+    },
+    {
+      "source": "microservices.md",
+      "topic": "microservices",
+      "text": "Microservices split business capabilities into independently deployable services. This improves team autonomy and release velocity, but requires clear service boundaries, API contracts, service discovery, distributed tracing, circuit breakers, and careful data ownership. Reliability depends on graceful degradation when dependencies are slow or unavailable."
+    },
+    {
+      "source": "observability.md",
+      "topic": "observability",
+      "text": "Observability connects metrics, logs, traces, and events so engineers can understand system behavior during incidents. High-cardinality traces reveal slow dependencies, while service level indicators expose whether users experience latency, errors, or saturation. Good telemetry turns distributed failure from guesswork into evidence."
+    }
+  ]
+}
+

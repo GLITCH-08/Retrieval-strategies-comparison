@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: semantic-rag-api
+    env: python
+    rootDir: backend
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: CHROMA_PERSIST_DIR
+        value: app/data/chroma
+      - key: CHROMA_COLLECTION_NAME
+        value: semantic_rag_chunks
+      - key: EMBEDDING_MODEL_NAME
+        value: sentence-transformers/all-MiniLM-L6-v2
+

@@ -1,0 +1,256 @@
+{
+  "queries_run": 3,
+  "json_output_path": "C:\\Users\\HP\\OneDrive\\Documents\\New project\\backend\\app\\benchmark\\benchmark_results.json",
+  "markdown_output_path": "C:\\Users\\HP\\OneDrive\\Documents\\New project\\backend\\app\\benchmark\\retrieval_benchmark.md",
+  "results": [
+    {
+      "query": "How does the system handle peak load during sudden traffic spikes?",
+      "expanded_query": "How does the system handle peak load during sudden traffic spikes? In technical architecture terms, focus on traffic spikes, high concurrency, load balancing, horizontal scaling, autoscaling.",
+      "strategy_a_results": [
+        {
+          "chunk_id": "load_balancing-2-0",
+          "source": "load-balancing.md",
+          "topic": "load_balancing",
+          "chunk_text": "Load balancing spreads requests across healthy instances so no single worker becomes saturated. Modern load balancers combine health checks, connection draining, weighted routing, and autoscaling signals to absorb traffic spikes. They are essential during peak load because they preserve throughput while failing over around degraded instances.",
+          "similarity_score": 0.5127
+        },
+        {
+          "chunk_id": "caching-3-0",
+          "source": "caching.md",
+          "topic": "caching",
+          "chunk_text": "Caching reduces latency and backend load by storing frequently requested data near the caller. Effective cache design considers cache keys, invalidation, time to live, stampede protection, and hit ratio. Edge caches, Redis, and in-memory application caches each fit different latency and consistency requirements.",
+          "similarity_score": 0.2826
+        },
+        {
+          "chunk_id": "scalability-0-0",
+          "source": "architecture-notes.md",
+          "topic": "scalability",
+          "chunk_text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth.",
+          "similarity_score": 0.2679
+        },
+        {
+          "chunk_id": "observability-7-0",
+          "source": "observability.md",
+          "topic": "observability",
+          "chunk_text": "Observability connects metrics, logs, traces, and events so engineers can understand system behavior during incidents. High-cardinality traces reveal slow dependencies, while service level indicators expose whether users experience latency, errors, or saturation. Good telemetry turns distributed failure from guesswork into evidence.",
+          "similarity_score": 0.2245
+        },
+        {
+          "chunk_id": "distributed_systems-1-0",
+          "source": "distributed-systems.md",
+          "topic": "distributed_systems",
+          "chunk_text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable.",
+          "similarity_score": 0.1637
+        }
+      ],
+      "strategy_b_results": [
+        {
+          "chunk_id": "load_balancing-2-0",
+          "source": "load-balancing.md",
+          "topic": "load_balancing",
+          "chunk_text": "Load balancing spreads requests across healthy instances so no single worker becomes saturated. Modern load balancers combine health checks, connection draining, weighted routing, and autoscaling signals to absorb traffic spikes. They are essential during peak load because they preserve throughput while failing over around degraded instances.",
+          "similarity_score": 0.5524
+        },
+        {
+          "chunk_id": "scalability-0-0",
+          "source": "architecture-notes.md",
+          "topic": "scalability",
+          "chunk_text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth.",
+          "similarity_score": 0.4355
+        },
+        {
+          "chunk_id": "caching-3-0",
+          "source": "caching.md",
+          "topic": "caching",
+          "chunk_text": "Caching reduces latency and backend load by storing frequently requested data near the caller. Effective cache design considers cache keys, invalidation, time to live, stampede protection, and hit ratio. Edge caches, Redis, and in-memory application caches each fit different latency and consistency requirements.",
+          "similarity_score": 0.3554
+        },
+        {
+          "chunk_id": "cloud_infrastructure-4-0",
+          "source": "cloud-infrastructure.md",
+          "topic": "cloud_infrastructure",
+          "chunk_text": "Cloud infrastructure packages compute, storage, networking, identity, and managed services into repeatable deployment units. Teams use infrastructure as code, container orchestration, regional redundancy, secret management, and policy controls to create environments that can scale consistently across development, staging, and production.",
+          "similarity_score": 0.2408
+        },
+        {
+          "chunk_id": "distributed_systems-1-0",
+          "source": "distributed-systems.md",
+          "topic": "distributed_systems",
+          "chunk_text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable.",
+          "similarity_score": 0.2407
+        }
+      ],
+      "strategy_a_avg_similarity": 0.2903,
+      "strategy_b_avg_similarity": 0.365,
+      "strategy_a_diversity": 5,
+      "strategy_b_diversity": 5,
+      "qualitative_comparison": "Enhanced retrieval improved or preserved semantic confidence while broadening topical coverage."
+    },
+    {
+      "query": "What design choices reduce latency for repeated user requests?",
+      "expanded_query": "What design choices reduce latency for repeated user requests? In technical architecture terms, focus on cache hit ratio, low latency, edge caching, in-memory caching, response time.",
+      "strategy_a_results": [
+        {
+          "chunk_id": "caching-3-0",
+          "source": "caching.md",
+          "topic": "caching",
+          "chunk_text": "Caching reduces latency and backend load by storing frequently requested data near the caller. Effective cache design considers cache keys, invalidation, time to live, stampede protection, and hit ratio. Edge caches, Redis, and in-memory application caches each fit different latency and consistency requirements.",
+          "similarity_score": 0.5047
+        },
+        {
+          "chunk_id": "ai_inference_systems-5-0",
+          "source": "ai-inference.md",
+          "topic": "ai_inference_systems",
+          "chunk_text": "AI inference systems must balance model quality, cost, and latency. Serving large models often requires batching, GPU scheduling, quantization, request prioritization, streaming responses, and fallback models. Retrieval augmented generation adds another dependency path, so vector search latency and prompt assembly must be optimized together.",
+          "similarity_score": 0.3598
+        },
+        {
+          "chunk_id": "scalability-0-0",
+          "source": "architecture-notes.md",
+          "topic": "scalability",
+          "chunk_text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth.",
+          "similarity_score": 0.3204
+        },
+        {
+          "chunk_id": "load_balancing-2-0",
+          "source": "load-balancing.md",
+          "topic": "load_balancing",
+          "chunk_text": "Load balancing spreads requests across healthy instances so no single worker becomes saturated. Modern load balancers combine health checks, connection draining, weighted routing, and autoscaling signals to absorb traffic spikes. They are essential during peak load because they preserve throughput while failing over around degraded instances.",
+          "similarity_score": 0.3071
+        },
+        {
+          "chunk_id": "distributed_systems-1-0",
+          "source": "distributed-systems.md",
+          "topic": "distributed_systems",
+          "chunk_text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable.",
+          "similarity_score": 0.2584
+        }
+      ],
+      "strategy_b_results": [
+        {
+          "chunk_id": "caching-3-0",
+          "source": "caching.md",
+          "topic": "caching",
+          "chunk_text": "Caching reduces latency and backend load by storing frequently requested data near the caller. Effective cache design considers cache keys, invalidation, time to live, stampede protection, and hit ratio. Edge caches, Redis, and in-memory application caches each fit different latency and consistency requirements.",
+          "similarity_score": 0.6809
+        },
+        {
+          "chunk_id": "ai_inference_systems-5-0",
+          "source": "ai-inference.md",
+          "topic": "ai_inference_systems",
+          "chunk_text": "AI inference systems must balance model quality, cost, and latency. Serving large models often requires batching, GPU scheduling, quantization, request prioritization, streaming responses, and fallback models. Retrieval augmented generation adds another dependency path, so vector search latency and prompt assembly must be optimized together.",
+          "similarity_score": 0.3681
+        },
+        {
+          "chunk_id": "scalability-0-0",
+          "source": "architecture-notes.md",
+          "topic": "scalability",
+          "chunk_text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth.",
+          "similarity_score": 0.3597
+        },
+        {
+          "chunk_id": "load_balancing-2-0",
+          "source": "load-balancing.md",
+          "topic": "load_balancing",
+          "chunk_text": "Load balancing spreads requests across healthy instances so no single worker becomes saturated. Modern load balancers combine health checks, connection draining, weighted routing, and autoscaling signals to absorb traffic spikes. They are essential during peak load because they preserve throughput while failing over around degraded instances.",
+          "similarity_score": 0.3253
+        },
+        {
+          "chunk_id": "distributed_systems-1-0",
+          "source": "distributed-systems.md",
+          "topic": "distributed_systems",
+          "chunk_text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable.",
+          "similarity_score": 0.2594
+        }
+      ],
+      "strategy_a_avg_similarity": 0.3501,
+      "strategy_b_avg_similarity": 0.3987,
+      "strategy_a_diversity": 5,
+      "strategy_b_diversity": 5,
+      "qualitative_comparison": "Enhanced retrieval improved or preserved semantic confidence while broadening topical coverage."
+    },
+    {
+      "query": "How should cloud microservices stay reliable when dependencies fail?",
+      "expanded_query": "How should cloud microservices stay reliable when dependencies fail? In technical architecture terms, focus on service boundaries, inter-service communication, resilience, service discovery, distributed tracing, cloud infrastructure, regional availability, managed compute.",
+      "strategy_a_results": [
+        {
+          "chunk_id": "microservices-6-0",
+          "source": "microservices.md",
+          "topic": "microservices",
+          "chunk_text": "Microservices split business capabilities into independently deployable services. This improves team autonomy and release velocity, but requires clear service boundaries, API contracts, service discovery, distributed tracing, circuit breakers, and careful data ownership. Reliability depends on graceful degradation when dependencies are slow or unavailable.",
+          "similarity_score": 0.6643
+        },
+        {
+          "chunk_id": "cloud_infrastructure-4-0",
+          "source": "cloud-infrastructure.md",
+          "topic": "cloud_infrastructure",
+          "chunk_text": "Cloud infrastructure packages compute, storage, networking, identity, and managed services into repeatable deployment units. Teams use infrastructure as code, container orchestration, regional redundancy, secret management, and policy controls to create environments that can scale consistently across development, staging, and production.",
+          "similarity_score": 0.4097
+        },
+        {
+          "chunk_id": "distributed_systems-1-0",
+          "source": "distributed-systems.md",
+          "topic": "distributed_systems",
+          "chunk_text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable.",
+          "similarity_score": 0.3849
+        },
+        {
+          "chunk_id": "scalability-0-0",
+          "source": "architecture-notes.md",
+          "topic": "scalability",
+          "chunk_text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth.",
+          "similarity_score": 0.3341
+        },
+        {
+          "chunk_id": "observability-7-0",
+          "source": "observability.md",
+          "topic": "observability",
+          "chunk_text": "Observability connects metrics, logs, traces, and events so engineers can understand system behavior during incidents. High-cardinality traces reveal slow dependencies, while service level indicators expose whether users experience latency, errors, or saturation. Good telemetry turns distributed failure from guesswork into evidence.",
+          "similarity_score": 0.3341
+        }
+      ],
+      "strategy_b_results": [
+        {
+          "chunk_id": "microservices-6-0",
+          "source": "microservices.md",
+          "topic": "microservices",
+          "chunk_text": "Microservices split business capabilities into independently deployable services. This improves team autonomy and release velocity, but requires clear service boundaries, API contracts, service discovery, distributed tracing, circuit breakers, and careful data ownership. Reliability depends on graceful degradation when dependencies are slow or unavailable.",
+          "similarity_score": 0.7327
+        },
+        {
+          "chunk_id": "cloud_infrastructure-4-0",
+          "source": "cloud-infrastructure.md",
+          "topic": "cloud_infrastructure",
+          "chunk_text": "Cloud infrastructure packages compute, storage, networking, identity, and managed services into repeatable deployment units. Teams use infrastructure as code, container orchestration, regional redundancy, secret management, and policy controls to create environments that can scale consistently across development, staging, and production.",
+          "similarity_score": 0.5415
+        },
+        {
+          "chunk_id": "distributed_systems-1-0",
+          "source": "distributed-systems.md",
+          "topic": "distributed_systems",
+          "chunk_text": "Distributed systems coordinate work across multiple nodes, which improves throughput and availability but introduces partial failure, network latency, consistency tradeoffs, and operational complexity. Production designs rely on replication, quorum decisions, idempotent operations, retries with backoff, and observability to make failures visible and recoverable.",
+          "similarity_score": 0.499
+        },
+        {
+          "chunk_id": "scalability-0-0",
+          "source": "architecture-notes.md",
+          "topic": "scalability",
+          "chunk_text": "Scalable systems preserve user experience as demand grows by combining horizontal replication, stateless application tiers, elastic compute pools, and automated capacity policies. The goal is not only to add more servers, but to remove shared bottlenecks, isolate hot paths, and keep resource utilization predictable during high concurrency and sustained growth.",
+          "similarity_score": 0.4491
+        },
+        {
+          "chunk_id": "observability-7-0",
+          "source": "observability.md",
+          "topic": "observability",
+          "chunk_text": "Observability connects metrics, logs, traces, and events so engineers can understand system behavior during incidents. High-cardinality traces reveal slow dependencies, while service level indicators expose whether users experience latency, errors, or saturation. Good telemetry turns distributed failure from guesswork into evidence.",
+          "similarity_score": 0.443
+        }
+      ],
+      "strategy_a_avg_similarity": 0.4254,
+      "strategy_b_avg_similarity": 0.5331,
+      "strategy_a_diversity": 5,
+      "strategy_b_diversity": 5,
+      "qualitative_comparison": "Enhanced retrieval improved or preserved semantic confidence while broadening topical coverage."
+    }
+  ]
+}
